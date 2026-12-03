@@ -303,6 +303,11 @@
     "category": "money-matters"
   },
   {
+    "id": "credit",
+    "text": "credit",
+    "category": "money-matters"
+  },
+  {
     "id": "science",
     "text": "science",
     "category": "subjects"
@@ -964,6 +969,11 @@
   {
     "id": "recruitment",
     "text": "recruitment",
+    "category": "marketing"
+  },
+  {
+    "id": "advertisement",
+    "text": "advertisement",
     "category": "marketing"
   },
   {
@@ -2403,6 +2413,11 @@
     "category": "workplaces"
   },
   {
+    "id": "companies",
+    "text": "companies",
+    "category": "workplaces"
+  },
+  {
     "id": "reasonable",
     "text": "reasonable",
     "category": "rating-and-qualities"
@@ -2683,6 +2698,36 @@
     "category": "verbs"
   },
   {
+    "id": "illustrates",
+    "text": "illustrates",
+    "category": "verbs"
+  },
+  {
+    "id": "harvest",
+    "text": "harvest",
+    "category": "verbs"
+  },
+  {
+    "id": "harvesting",
+    "text": "harvesting",
+    "category": "verbs"
+  },
+  {
+    "id": "evaporate",
+    "text": "evaporate",
+    "category": "verbs"
+  },
+  {
+    "id": "attract",
+    "text": "attract",
+    "category": "verbs"
+  },
+  {
+    "id": "compared",
+    "text": "compared",
+    "category": "verbs"
+  },
+  {
     "id": "energetic",
     "text": "energetic",
     "category": "adjectives"
@@ -2855,6 +2900,41 @@
   {
     "id": "various",
     "text": "various",
+    "category": "adjectives"
+  },
+  {
+    "id": "purified",
+    "text": "purified",
+    "category": "adjectives"
+  },
+  {
+    "id": "entire",
+    "text": "entire",
+    "category": "adjectives"
+  },
+  {
+    "id": "unique",
+    "text": "unique",
+    "category": "adjectives"
+  },
+  {
+    "id": "interesting",
+    "text": "interesting",
+    "category": "adjectives"
+  },
+  {
+    "id": "convinced",
+    "text": "convinced",
+    "category": "adjectives"
+  },
+  {
+    "id": "competitive",
+    "text": "competitive",
+    "category": "adjectives"
+  },
+  {
+    "id": "genuine",
+    "text": "genuine",
     "category": "adjectives"
   },
   {
@@ -4325,6 +4405,11 @@
     "category": "works-and-jobs"
   },
   {
+    "id": "farmer",
+    "text": "farmer",
+    "category": "works-and-jobs"
+  },
+  {
     "id": "blue",
     "text": "blue",
     "category": "color",
@@ -4440,6 +4525,26 @@
   {
     "id": "fortnight",
     "text": "fortnight",
+    "category": "expressions-and-time"
+  },
+  {
+    "id": "finally",
+    "text": "finally",
+    "category": "expressions-and-time"
+  },
+  {
+    "id": "firstly",
+    "text": "firstly",
+    "category": "expressions-and-time"
+  },
+  {
+    "id": "month",
+    "text": "month",
+    "category": "expressions-and-time"
+  },
+  {
+    "id": "secondly",
+    "text": "secondly",
     "category": "expressions-and-time"
   },
   {
@@ -4810,6 +4915,36 @@
   {
     "id": "sufficient",
     "text": "sufficient",
+    "category": "other"
+  },
+  {
+    "id": "properly",
+    "text": "properly",
+    "category": "other"
+  },
+  {
+    "id": "filtration",
+    "text": "filtration",
+    "category": "other"
+  },
+  {
+    "id": "finishing",
+    "text": "finishing",
+    "category": "other"
+  },
+  {
+    "id": "sugar",
+    "text": "sugar",
+    "category": "other"
+  },
+  {
+    "id": "completely",
+    "text": "completely",
+    "category": "other"
+  },
+  {
+    "id": "impact",
+    "text": "impact",
     "category": "other"
   }
 ]

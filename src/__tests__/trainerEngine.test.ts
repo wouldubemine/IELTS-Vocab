@@ -62,8 +62,8 @@ describe('Phase 1 & 3 — Catalog Integrity & Cross-Category Shared Progress', (
     expect(CATALOG.categories).toHaveLength(37);
     expect(CATALOG.categories[0].name).toBe('Days of the week');
     expect(CATALOG.categories[36].name).toBe('Other');
-    expect(WORDS.length).toBe(923);
-    expect(CATALOG.uniqueWordCount).toBe(919);
+    expect(WORDS.length).toBe(950);
+    expect(CATALOG.uniqueWordCount).toBe(946);
 
     for (const w of WORDS) {
       expect(w.id.length).toBeGreaterThan(0);
