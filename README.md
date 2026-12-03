@@ -2,7 +2,7 @@
 
 # Lexicon Folio
 
-**A free, offline-ready trainer for the 1,200 most repeated IELTS Listening words.**
+**A free, offline-ready trainer for 950 commonly repeated IELTS Listening words.**
 
 [![Live Demo](https://img.shields.io/badge/demo-live-2ea44f)](https://ielts-vocab-henna.vercel.app)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -19,7 +19,7 @@ IELTS Listening punishes spelling mistakes. Most vocabulary tools are paid, need
 
 ## Features
 
-- **1,200 words** across **37 official IELTS topic categories**
+- **950 words** across **37 official IELTS topic categories**
 - **4 practice modes**
   | Mode | What it trains |
   |---|---|

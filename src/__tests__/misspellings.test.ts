@@ -3,7 +3,7 @@ import { WORDS } from '../data/catalog';
 import { normalizeAnswerString } from '../lib/answerCheck';
 import { generateSpellingChoices } from '../lib/misspellings';
 
-describe('Phase 7 — Plausible IELTS Spelling Choice Generator Across Entire 923-Word Corpus', () => {
+describe('Phase 7 — Plausible IELTS Spelling Choice Generator Across Entire 950-Word Corpus', () => {
   it('generates 4 unique choices (1 exact right + 3 genuine misspellings) for EVERY single word in words.json without alt collisions', () => {
     const start = performance.now();
 
@@ -35,7 +35,7 @@ describe('Phase 7 — Plausible IELTS Spelling Choice Generator Across Entire 92
     }
 
     const elapsedMs = performance.now() - start;
-    // Fast O(1) generation: all 923 entries complete well under 250ms
+    // Fast O(1) generation: all 950 entries complete well under 250ms
     expect(elapsedMs).toBeLessThan(400);
   });
 
