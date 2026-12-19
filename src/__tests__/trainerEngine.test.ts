@@ -59,11 +59,12 @@ class MemoryStorage {
 
 describe('Phase 1 & 3 — Catalog Integrity & Cross-Category Shared Progress', () => {
   it('loads all 37 canonical categories in order with clean ASCII canonical text', () => {
-    expect(CATALOG.categories).toHaveLength(37);
+    expect(CATALOG.categories).toHaveLength(38);
     expect(CATALOG.categories[0].name).toBe('Days of the week');
     expect(CATALOG.categories[36].name).toBe('Other');
-    expect(WORDS.length).toBe(950);
-    expect(CATALOG.uniqueWordCount).toBe(946);
+    expect(CATALOG.categories[37].name).toBe('Writing Task 1');
+    expect(WORDS.length).toBe(1017);
+    expect(CATALOG.uniqueWordCount).toBe(1013);
 
     for (const w of WORDS) {
       expect(w.id.length).toBeGreaterThan(0);

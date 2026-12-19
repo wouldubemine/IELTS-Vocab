@@ -4946,5 +4946,343 @@
     "id": "impact",
     "text": "impact",
     "category": "other"
+  },
+  {
+    "id": "increased-significantly",
+    "text": "increased significantly",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "rose-steadily",
+    "text": "rose steadily",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "climbed-sharply",
+    "text": "climbed sharply",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "grew-gradually",
+    "text": "grew gradually",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "surged-dramatically",
+    "text": "surged dramatically",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "experienced-a-noticeable-increase",
+    "text": "experienced a noticeable increase",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "witnessed-substantial-growth",
+    "text": "witnessed substantial growth",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "declined-steadily",
+    "text": "declined steadily",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "fell-gradually",
+    "text": "fell gradually",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "dropped-sharply",
+    "text": "dropped sharply",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "decreased-considerably",
+    "text": "decreased considerably",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "plunged-dramatically",
+    "text": "plunged dramatically",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "experienced-a-significant-decline",
+    "text": "experienced a significant decline",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "remained-stable",
+    "text": "remained stable",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "stayed-constant",
+    "text": "stayed constant",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "showed-little-change",
+    "text": "showed little change",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "remained-virtually-unchanged",
+    "text": "remained virtually unchanged",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "fluctuated-slightly",
+    "text": "fluctuated slightly",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "fluctuated-considerably",
+    "text": "fluctuated considerably",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "experienced-minor-fluctuations",
+    "text": "experienced minor fluctuations",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "followed-an-erratic-pattern",
+    "text": "followed an erratic pattern",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "compares",
+    "text": "compares",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "presents",
+    "text": "presents",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "provides-information-about",
+    "text": "provides information about",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "depicts",
+    "text": "depicts",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "overall",
+    "text": "Overall",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "in-general",
+    "text": "In general",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "broadly-speaking",
+    "text": "Broadly speaking",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "it-is-evident-that",
+    "text": "It is evident that",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "meanwhile",
+    "text": "Meanwhile",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "in-contrast",
+    "text": "In contrast",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "by-contrast",
+    "text": "By contrast",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "similarly",
+    "text": "Similarly",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "likewise",
+    "text": "Likewise",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "in-comparison",
+    "text": "In comparison",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "regarding",
+    "text": "Regarding",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "with-regard-to",
+    "text": "With regard to",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "turning-to",
+    "text": "Turning to",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "as-for",
+    "text": "As for",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "subsequently",
+    "text": "Subsequently",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "thereafter",
+    "text": "Thereafter",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "by-the-end-of-the-period",
+    "text": "By the end of the period",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "was-built",
+    "text": "was built",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "was-constructed",
+    "text": "was constructed",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "was-added",
+    "text": "was added",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "was-introduced",
+    "text": "was introduced",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "was-established",
+    "text": "was established",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "was-developed",
+    "text": "was developed",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "was-demolished",
+    "text": "was demolished",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "was-removed",
+    "text": "was removed",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "was-replaced",
+    "text": "was replaced",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "disappeared",
+    "text": "disappeared",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "was-cleared",
+    "text": "was cleared",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "to-the-north-of",
+    "text": "to the north of",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "to-the-south-of",
+    "text": "to the south of",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "to-the-east-of",
+    "text": "to the east of",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "to-the-west-of",
+    "text": "to the west of",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "in-the-centre-of",
+    "text": "in the centre of",
+    "category": "writing-task-1",
+    "alt": [
+      "in the center of"
+    ]
+  },
+  {
+    "id": "adjacent-to",
+    "text": "adjacent to",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "next-to",
+    "text": "next to",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "opposite",
+    "text": "opposite",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "along",
+    "text": "along",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "surrounding",
+    "text": "surrounding",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "was-relocated",
+    "text": "was relocated",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "was-moved",
+    "text": "was moved",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "was-shifted",
+    "text": "was shifted",
+    "category": "writing-task-1"
+  },
+  {
+    "id": "was-transferred",
+    "text": "was transferred",
+    "category": "writing-task-1"
   }
 ]

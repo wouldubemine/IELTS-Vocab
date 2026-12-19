@@ -101,7 +101,7 @@ export function HomeView({ onNavigate, onAnnounce }: HomeViewProps) {
               Mastered
             </h1>
             <p className="page-lead">
-              37 exam categories · {learningCount} in progress ·{' '}
+              {CATALOG.categories.length} exam categories · {learningCount} in progress ·{' '}
               {effectiveStreak > 0
                 ? `${effectiveStreak}-day active streak`
                 : 'Start today’s spelling session'}
@@ -350,7 +350,7 @@ export function HomeView({ onNavigate, onAnnounce }: HomeViewProps) {
         </div>
       )}
 
-      {/* All 37 Categories Grid or Compact List */}
+      {/* All Categories Grid or Compact List */}
       {filteredCategories.length === 0 ? (
         <div
           className="folio-card"

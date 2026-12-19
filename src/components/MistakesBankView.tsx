@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { getCategoryById, WORDS } from '../data/catalog';
+import { CATALOG, getCategoryById, WORDS } from '../data/catalog';
 import { getRemainingBankClears } from '../lib/storage';
 import { useAudio } from '../state/AudioContext';
 import { useTrainer } from '../state/TrainerContext';
@@ -207,7 +207,7 @@ export function MistakesBankView({
               className="btn btn-primary"
               onClick={() => onNavigate('#/')}
             >
-              <span>Explore all 37 categories</span>
+              <span>Explore all {CATALOG.categories.length} categories</span>
               <Icon name="arrow-right" size={18} />
             </button>
 

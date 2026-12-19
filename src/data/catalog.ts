@@ -10,7 +10,7 @@ type SeedCategory = {
 };
 
 /**
- * Exact 37 categories in source PDF order (Spec Section 3.1).
+ * The 37 source PDF categories in order, plus added categories (Spec Section 3.1).
  * Each gets a deterministic tint index (0..7) and an italic Fraunces monogram mark.
  */
 const CANONICAL_CATEGORY_SEEDS: SeedCategory[] = [
@@ -51,6 +51,8 @@ const CANONICAL_CATEGORY_SEEDS: SeedCategory[] = [
   { id: 'color', name: 'Color', mark: 'Cl' },
   { id: 'expressions-and-time', name: 'Expressions and time', mark: 'Tm' },
   { id: 'other', name: 'Other', mark: 'Ot' },
+  // Added after the original PDF categories: IELTS Writing Task 1 phrases.
+  { id: 'writing-task-1', name: 'Writing Task 1', mark: 'W1' },
 ];
 
 function buildCatalog(): {

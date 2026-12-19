@@ -1,5 +1,6 @@
 import type { MouseEvent, ReactNode } from 'react';
 import type { NavSection, ResolvedTheme, ThemePreference } from '../types/word';
+import { CATALOG } from '../data/catalog';
 import { Icon, type IconName } from './Icon';
 
 interface AppShellProps {
@@ -137,7 +138,7 @@ export function AppShell({
                         </span>
                         <span className="side-nav-link-label">{item.label}</span>
                         {item.section === 'home' && (
-                          <span className="side-nav-count side-nav-meta">37</span>
+                          <span className="side-nav-count side-nav-meta">{CATALOG.categories.length}</span>
                         )}
                         {item.section === 'mistakes' && (
                           <span
